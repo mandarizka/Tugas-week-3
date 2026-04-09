@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'tutorial_11_2.dart';
 
 class Tutorial111Page extends StatelessWidget {
   const Tutorial111Page({super.key});
@@ -16,7 +17,7 @@ class Tutorial111Page extends StatelessWidget {
                 mainAxisAlignment: MainAxisAlignment.center,
                 children: [
                   Text(
-                    "Page 1",
+                    "Home",
                     style: TextStyle(fontSize: 32, color: Colors.white),
                   ),
                   SizedBox(height: 12),
@@ -28,25 +29,10 @@ class Tutorial111Page extends StatelessWidget {
               ),
             ),
           ),
-          Container(
-            color: const Color.fromARGB(255, 144, 215, 225),
-            child: const Center(
-              child: Column(
-                mainAxisAlignment: MainAxisAlignment.center,
-                children: [
-                  Text(
-                    "Page 2",
-                    style: TextStyle(fontSize: 32, color: Colors.white),
-                  ),
-                  SizedBox(height: 12),
-                  Text(
-                    "Ini halaman kedua",
-                    style: TextStyle(fontSize: 18, color: Colors.white),
-                  ),
-                ],
-              ),
-            ),
-          ),
+
+          // PAGE EMAIL → isi dari tutorial_11_2.dart
+          const Tutorial112Page(),
+
           Container(
             color: const Color.fromARGB(255, 175, 134, 246),
             child: const Center(
@@ -54,7 +40,7 @@ class Tutorial111Page extends StatelessWidget {
                 mainAxisAlignment: MainAxisAlignment.center,
                 children: [
                   Text(
-                    "Page 3",
+                    "Profile",
                     style: TextStyle(fontSize: 32, color: Colors.white),
                   ),
                   SizedBox(height: 12),

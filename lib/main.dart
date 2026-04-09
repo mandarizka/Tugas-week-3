@@ -41,7 +41,7 @@ class HomePage extends StatelessWidget {
           const SizedBox(height: 12),
           Container(
             height: 100,
-            color: const Color.fromARGB(255, 70, 142, 176),
+            color: Color.fromARGB(255, 70, 142, 176),
             child: const Center(
               child: Text("NIM : 103042310062", style: TextStyle(fontSize: 20)),
             ),
@@ -54,8 +54,8 @@ class HomePage extends StatelessWidget {
           ),
           const SizedBox(height: 12),
 
-          GestureDetector(
-            onTap: () {
+          TextButton(
+            onPressed: () {
               Navigator.push(
                 context,
                 MaterialPageRoute(
@@ -65,11 +65,7 @@ class HomePage extends StatelessWidget {
             },
             child: const Text(
               "Go to Tutorial 11-1",
-              style: TextStyle(
-                fontSize: 22,
-                color: Color.fromARGB(255, 0, 0, 0),
-                decoration: TextDecoration.underline,
-              ),
+              style: TextStyle(fontSize: 22),
             ),
           ),
         ],
